@@ -202,7 +202,7 @@ export default function ScrollSequence({ onProgress, onLoadingComplete }) {
 
     let animationFrameId;
     const updateFrame = () => {
-      const ease = 0.12;
+      const ease = 0.16;
       const diff = targetFrameRef.current - currentFrameRef.current;
 
       if (Math.abs(diff) > 0.02) {

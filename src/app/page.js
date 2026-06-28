@@ -28,7 +28,7 @@ export default function Home() {
     if (!isAutoScrolling) return;
 
     let animationFrameId;
-    const scrollSpeed = 0.95; // pixels per frame (about 57px per second at 60Hz)
+    const scrollSpeed = 1.4; // pixels per frame (about 84px per second at 60Hz)
 
     const performAutoScroll = () => {
       const currentScroll = window.scrollY;
